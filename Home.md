@@ -12,7 +12,8 @@ Content may include the following:
 * Describe the difference between running a container and running a service. 
 * Interpret the output of “docker inspect” commands. 
 * Convert an application deployment into a stack file using a YAML compose file with "docker stack deploy" 
-* Manipulate a running stack of services. * Describe and demonstrate orchestration activities. 
+* Manipulate a running stack of services. 
+* Describe and demonstrate orchestration activities. 
 * Increase the number of replicas. 
 * Add networks, publish ports. 
 * Mount volumes. 
